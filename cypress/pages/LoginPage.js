@@ -2,7 +2,7 @@ class LoginPage {
 
 
  url='https://www.edu.goit.global/account/login';
- emeil='#user_email';
+ email='#user_email';
  password='#user_password';
  loginButton='.next-1jphuq5';
  forgetPassword='.next-1f1fv1i > .next-1qrvie4';
@@ -16,7 +16,7 @@ urlGit(){
 
 
 emailGonder(mail){
-    cy.get(this.emeil).type(mail);
+    cy.get(this.email).type(mail);
 }
 
 passwordGonder(pass){
